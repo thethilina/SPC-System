@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Pharmacy API t/Pharmacy API t.csproj" Id="22214b4e-dd70-4db2-a992-5bfd2141074b" />
+  <Project Path="SPC-ClinetApp/SPC-ClinetApp.csproj" Id="d3d2ce43-c70d-4312-b017-8dd27cb50838" />
+  <Project Path="Supplier &amp; Tender API/Supplier &amp; Tender API.csproj" Id="11a37587-610b-44a8-8297-1d924cd15dd4" />
+  <Project Path="Suppliers API/Inventory API.csproj" Id="60c689b0-b580-4a87-885d-6d37a8bda936" />
+</Solution>

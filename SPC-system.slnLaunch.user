@@ -1,0 +1,23 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Suppliers API\\Inventory API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Pharmacy API t\\Pharmacy API t.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Supplier & Tender API\\Supplier & Tender API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "SPC-ClinetApp\\SPC-ClinetApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
